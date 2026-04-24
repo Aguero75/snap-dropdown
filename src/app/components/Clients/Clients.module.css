@@ -1,0 +1,21 @@
+.clients {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  margin-top: auto;
+  padding-top: 100px;
+}
+
+.clients svg {
+  height: auto;
+  opacity: 0.6;
+}
+
+@media (max-width: 900px) {
+  .clients {
+    padding-top: 48px;
+    gap: 24px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
